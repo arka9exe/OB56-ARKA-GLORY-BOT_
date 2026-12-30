@@ -75,8 +75,8 @@ class Config:
         "US": "es", "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "es"
     }
 
-    BRAND = "ARKA"
-    PASSWORD_PREFIX = "ARKA"
+    BRAND = "ᴀʀᴋᴀ"
+    PASSWORD_PREFIX = "ᴀʀᴋᴀ"
     NICK_PREFIX = "ᴀʀᴋᴀ"
 
 
